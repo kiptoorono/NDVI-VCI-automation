@@ -1,7 +1,4 @@
-"""
-Exact hard-coded copy of the payout logic from PAYOUT.PY,
-with no config imports and a fixed workbook path.
-"""
+
 
 from typing import List
 
